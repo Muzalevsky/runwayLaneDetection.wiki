@@ -5,8 +5,9 @@
 
 ## Metrics 
 
-Dataset Name: 2023-06-21
-Model Name: train-2023-06-214 
+* Dataset Name: 2023-06-21
+
+* Model Name: train-2023-06-214 
 
 | Class       | Images | Instances | Precision | Recall | mAP50 | mAP50-95 | 
 |:-----------:|:------:|:---------:|:---------:|:------:|:-----:|:--------:|
