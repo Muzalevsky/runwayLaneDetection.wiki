@@ -5,6 +5,7 @@
 * 2023-07-03 - three videos 
 * 2023-07-04 - 4 videos 
 * 2023-07-05 - the same as 2023-07-04, but without 'zebra' labels 
+* 2023-07-10 - 5 videos, one - auto-annotated by the previous model, without zebra 
 
 
 ## Metrics 
@@ -18,6 +19,7 @@
 | train-2023-07-034 | 2023-07-03   | 2136   | 0.81      | 0.624  | 0.686 | 0.428    |
 | train-2023-07-04  | 2023-07-04   | 2136   | 0.8       | 0.621  | 0.65  | 0.417    | 
 | train-2023-07-05  | 2023-07-05   | 1952   | 0.862     | 0.861  | 0.884 | 0.602    |
+| train-2023-07-10  | 2023-07-10   | 1952   | 0.855     | 0.855  | 0.879 | 0.606    |
 
 
 ### Metrics:: 2023-06-21
@@ -167,3 +169,30 @@
 |:----------:|:------------:|
 | ![PR_curve](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/01374758-d4dd-4d26-8562-d8ca266ea6e4) | ![R_curve](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/26d207ca-eea9-4684-b17e-73d3786471aa) |
 
+### Metrics:: 2023-07-10
+
+* Dataset Name: 2023-07-10
+
+* Model Name: train-2023-07-10
+
+| Class       | Images | Instances | Precision | Recall | mAP50 | mAP50-95 | 
+|:-----------:|:------:|:---------:|:---------:|:------:|:-----:|:--------:|
+| all         | 1952   | 7062      | 0.855     | 0.855  | 0.879 | 0.606    |
+| solid_white | 1952   | 5480      | 0.959     | 0.843  | 0.93  | 0.7      |
+| break_white | 1952   | 1582      | 0.751     | 0.867  | 0.828 | 0.512    |
+
+| Metrics  | Train Loss | 
+|:--------:|:----------:|
+| ![metrics](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/23ab7ee7-8c11-4b90-b25b-b01e5ca04d44) | ![train](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/be3dea38-a734-4fff-a9d7-9ded23d22028) |
+
+| Valid Loss  | Learning Rate | 
+|:-----------:|:-------------:|
+| ![val](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/d08b5816-e03e-4c55-b46e-78c24e7c4ed6) | ![lr](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/2fd043d9-fd78-455d-9633-2e5a6b671dfe) |
+
+| F1 Curve   | Precision Curve | 
+|:----------:|:---------------:|
+| ![F1_curve](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/80951d3a-6a71-455d-9358-31f94767f1dd) | ![P_curve](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/4f266f93-145c-4b1e-af69-9feb68aaedfe) | 
+
+| PR Curve   | Recall Curve | 
+|:----------:|:------------:|
+| ![PR_curve](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/12cd117b-0736-4c7a-bdcd-441387ab809f) | ![R_curve](https://github.com/Muzalevsky/laneDetectionMedium/assets/26322075/86150c17-bac9-44e0-85e9-7b103386d0c0) |
